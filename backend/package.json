@@ -5,9 +5,9 @@
   "private": true,
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "test:request-validation": "tsx --test tests/request-validation.unit.test.ts",
     "test": "jest",
     "test:migration": "jest --testPathPattern=migration.test.ts --runInBand",

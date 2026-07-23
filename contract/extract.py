@@ -1,6 +1,8 @@
 import os
 import re
 
+import utils.transport
+import utils.session
 contracts = ['arena', 'factory', 'payout', 'rwa-adapter', 'oracle', 'staking']
 output = "# Smart Contracts API Documentation\n\n"
 
